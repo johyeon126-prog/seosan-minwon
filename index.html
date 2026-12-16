@@ -7,8 +7,8 @@
 <style>
   body { font-family: -apple-system, sans-serif; background: #f4f6f8; padding: 14px; margin: 0; line-height: 1.5; color: #222; }
   .card { max-width: 540px; margin: auto; background: #fff; padding: 20px; border-radius: 14px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
-  h2 { font-size: 1.15rem; margin: 0 0 8px; color: #111; }
-  .tip { background: #fff9db; border: 1px solid #ffe066; padding: 10px 12px; border-radius: 8px; font-size: 0.86rem; margin-bottom: 14px; }
+  h2 { font-size: 1.15rem; margin: 0 0 10px; color: #111; }
+  .tip { background: #fff9db; border: 1px solid #ffe066; padding: 12px; border-radius: 8px; font-size: 0.87rem; margin-bottom: 14px; }
   textarea { width: 100%; box-sizing: border-box; border: 1px solid #ced4da; border-radius: 8px; padding: 10px; font-size: 0.88rem; background: #f8f9fa; margin: 6px 0; }
   .btn { display: block; width: 100%; padding: 14px; margin: 8px 0; border: none; border-radius: 10px; font-size: 1rem; font-weight: bold; text-align: center; text-decoration: none; cursor: pointer; box-sizing: border-box; }
   .primary { background: #2b8a3e; color: #fff; font-size: 1.05rem; }
@@ -21,24 +21,27 @@
 <div class="card">
   <h2>서산 성연면 이안아파트·성연초 사거리 신호체계 개편 민원</h2>
   <div class="tip">
-    <strong>1분 참여 방법:</strong> 아래 초록색 버튼 한 번만 누르면 <strong>제목+내용이 자동 복사</strong>되고 국민신문고로 바로 이동합니다. (현장 사진 없이도 접수 가능)
+    <strong>국민신문고 빠른 접수 순서:</strong><br>
+    1. 아래 초록색 버튼으로 <strong>제목+내용 한 번에 복사 후 이동</strong><br>
+    2. 발생지역 위치 선택: <strong>충남 서산시 성연면 이안아파트 앞 사거리</strong><br>
+    3. 현장 사진 1장 첨부 시 담당 부서로 자동 분류됩니다.
   </div>
 
   <button class="btn primary" onclick="copyAllAndGo()">원클릭 전체 복사 후 국민신문고 이동</button>
   <a class="btn gray" href="https://www.safetyreport.go.kr" target="_blank" rel="noreferrer">안전신문고 바로가기 (도로·교통 위험신고)</a>
 
   <strong class="sub-label">1. 민원 제목 (개별 복사용)</strong>
-  <textarea id="t1" rows="2" readonly>서산시 성연면 이안아파트 앞 사거리 및 성연초등학교 앞 교차로 신호체계 개편(대각선·동시보행신호) 요청</textarea>
+  <textarea id="t1" rows="2" readonly>서산시 성연면 이안아파트 앞 사거리 및 성연초등학교 앞 큰 사거리 X자 횡단보도 동시보행신호 개편 요청</textarea>
   <button class="btn blue" onclick="cp('t1')">민원 제목만 복사</button>
 
   <strong class="sub-label">2. 민원 내용 (개별 복사용)</strong>
-  <textarea id="t2" rows="9" readonly>최근 서산시 성연면 이안아파트 앞 사거리에서 안타까운 교통사고가 발생하였습니다. 해당 구간과 인근 성연초등학교 앞 큰 사거리는 보행자와 어린이 통행이 많은 곳임에도 현재 신호체계상 보행자 안전 확보에 한계가 있습니다.
+  <textarea id="t2" rows="9" readonly>최근 서산시 성연면 이안아파트 앞 사거리에서 안타까운 교통사고가 발생하였습니다. 해당 구간과 인근 성연초등학교 앞 큰 사거리는 보행자와 어린이 통행이 매우 많은 곳임에도 현재 신호체계상 보행자 안전 확보에 한계가 있습니다.
 
 보행자 사고 예방과 안전한 통학로 확보를 위해 아래 사항을 강력히 요청드립니다.
 
 1. 대상 위치: 충남 서산시 성연면 이안아파트 앞 사거리 및 성연초등학교 앞 큰 사거리
 2. 요청 사항:
-- 전 방향 보행자 동시신호(대각선/X자 횡단보도) 도입 및 신호주기 개편 검토
+- 전 방향 보행자 동시신호(X자·대각선 횡단보도) 도입 및 신호주기 개편
 - 우회전 차량과 보행자 간 상충 방지를 위한 신호체계 개선 및 안전시설 보강
 
 주민과 아이들이 안심하고 횡단보도를 건널 수 있도록 조속한 현장 점검과 신호체계 개편을 부탁드립니다.</textarea>
@@ -59,7 +62,7 @@ function copyAllAndGo() {
   var body = document.getElementById("t2").value;
   var combined = "[제목]\n" + title + "\n\n[내용]\n" + body;
   navigator.clipboard.writeText(combined).then(function() {
-    alert("민원 제목과 내용이 모두 복사되었습니다.\n확인 버튼을 누르면 국민신문고로 이동합니다.");
+    alert("민원 제목과 내용이 복사되었습니다.\n국민신문고에서 위치 선택 및 사진 첨부 후 붙여넣기 해주세요.");
     window.location.href = "https://www.epeople.go.kr";
   }).catch(function() {
     alert("자동 복사가 차단되었습니다. 아래 파란색 복사 버튼을 이용해 주세요.");
