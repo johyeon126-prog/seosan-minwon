@@ -1,1 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>서산 성연면 이안아파트·성연초 사거리 신호체계 개편 민원</title>
+<style>
+  body { font-family: sans-serif; background: #f4f6f8; padding: 16px; margin: 0; line-height: 1.5; }
+  .card { max-width: 540px; margin: auto; background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+  h2 { font-size: 1.15rem; margin-top: 0; color: #111; }
+  textarea { width: 100%; box-sizing: border-box; border: 1px solid #ccc; border-radius: 8px; padding: 10px; font-size: 0.9rem; background: #f9fafb; margin: 6px 0; }
+  .btn { display: block; width: 100%; padding: 13px; margin: 8px 0 16px; border: none; border-radius: 8px; font-size: 1rem; font-weight: bold; text-align: center; text-decoration: none; cursor: pointer; box-sizing: border-box; }
+  .blue { background: #1c7ed6; color: #fff; }
+  .green { background: #2b8a3e; color: #fff; }
+  .gray { background: #495057; color: #fff; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h2>서산 성연면 이안아파트·성연초 사거리 신호체계 개편 민원</h2>
+  <p>아래 버튼으로 제목과 내용을 복사한 뒤 국민신문고에 붙여넣어 접수해 주세요.</p>
+
+  <strong>1. 민원 제목</strong>
+  <textarea id="t1" rows="2" readonly>서산시 성연면 이안아파트 앞 사거리 및 성연초등학교 앞 교차로 신호체계 개편(대각선·동시보행신호) 요청</textarea>
+  <button class="btn blue" onclick="cp('t1')">민원 제목 복사</button>
+
+  <strong>2. 민원 내용</strong>
+  <textarea id="t2" rows="9" readonly>최근 서산시 성연면 이안아파트 앞 사거리에서 안타까운 교통사고가 발생하였습니다. 해당 구간과 인근 성연초등학교 앞 큰 사거리는 보행자와 어린이 통행이 많은 곳임에도 현재 신호체계상 보행자 안전 확보에 한계가 있습니다.
+
+보행자 사고 예방과 안전한 통학로 확보를 위해 아래 사항을 강력히 요청드립니다.
+
+1. 대상 위치: 충남 서산시 성연면 이안아파트 앞 사거리 및 성연초등학교 앞 큰 사거리
+2. 요청 사항:
+- 전 방향 보행자 동시신호(대각선/X자 횡단보도) 도입 및 신호주기 개편 검토
+- 우회전 차량과 보행자 간 상충 방지를 위한 신호체계 개선 및 안전시설 보강
+
+주민과 아이들이 안심하고 횡단보도를 건널 수 있도록 조속한 현장 점검과 신호체계 개편을 부탁드립니다.</textarea>
+  <button class="btn blue" onclick="cp('t2')">민원 내용 복사</button>
+
+  <strong>3. 민원 접수 바로가기</strong>
+  <a class="btn green" href="https://www.epeople.go.kr/nep/pttn/gnrlPttn/PttnRqstWrtnInfo.npaid" target="_blank">국민신문고 민원신청 바로가기</a>
+  <a class="btn gray" href="https://www.safetyreport.go.kr/" target="_blank">안전신문고 바로가기</a>
+</div>
+<script>
+function cp(id) {
+  var el = document.getElementById(id);
+  el.select();
+  el.setSelectionRange(0, 99999);
+  navigator.clipboard.writeText(el.value);
+  alert("복사되었습니다. 국민신문고에 붙여넣기 하세요.");
+}
+</script>
+</body>
+</html>
 
